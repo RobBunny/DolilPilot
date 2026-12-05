@@ -5,6 +5,8 @@
 
 AI-Powered Tender Readiness and Document Compliance for Bangladeshi SMEs.
 
+Frontend Demo: https://dolil-pilot.vercel.app/
+
 ## Competition
 
 Aethermind 2026 National Innovation Challenge · Round 1 static frontend prototype. Theme: **AI and Software for Social Good with a Sustainable Business Model**. Category: **2.5 Industry and Enterprise Automation**. Primary UN SDG: **SDG 8, Target 8.3**.
